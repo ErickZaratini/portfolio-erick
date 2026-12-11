@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ez-neon" x1="7" y1="8" x2="57" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E7DF"/>
+      <stop offset=".52" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#FF5A66"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#060817"/>
+  <rect x="1" y="1" width="62" height="62" rx="14" stroke="url(#ez-neon)" stroke-opacity=".7"/>
+  <path d="M29 15H12V49H29M12 32H27M36 15H53L36 49H53" stroke="url(#ez-neon)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

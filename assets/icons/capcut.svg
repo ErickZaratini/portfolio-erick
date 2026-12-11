@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="CapCut">
+  <rect width="24" height="24" rx="5" fill="#111317"/>
+  <path d="M4.2 7.8h8.1v3.05H7.25v2.3h5.05v3.05H4.2V7.8Z" fill="#fff"/>
+  <path d="M17.75 5.05h2.05v13.9h-2.05V5.05Z" fill="#fff"/>
+  <path d="M3.15 5.35h2.1l15.6 13.3h-2.1L3.15 5.35Z" fill="#4EF0E6" opacity=".95"/>
+  <path d="M7.8 5.35h2.1l10.95 9.33v2.47L7.8 5.35Z" fill="#FF4DA1" opacity=".95"/>
+</svg>
